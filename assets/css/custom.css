@@ -299,3 +299,28 @@ h1, h2, h3 {
     text-align: center;
   }
 }
+
+/* RF and quantum sensing banner */
+.rt-banner {
+  margin: 1.1rem 0 1.4rem;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--rt-line);
+  box-shadow: 0 12px 30px rgba(23, 32, 51, 0.10);
+  background: #0d1b2a;
+}
+
+.rt-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 1;
+  object-fit: contain;
+}
+
+@media (max-width: 760px) {
+  .rt-banner {
+    margin: 0.9rem 0 1.1rem;
+    border-radius: 16px;
+  }
+}
